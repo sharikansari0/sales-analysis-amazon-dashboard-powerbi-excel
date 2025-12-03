@@ -154,7 +154,7 @@ Download the `.pbix` file and open it directly in **Power BI Desktop**.
 
 ---
 
-...
+```
 ## 📁 Repository Structure
 sales-analysis-amazon-dashboard-pbi-excel/
 │
@@ -169,7 +169,7 @@ sales-analysis-amazon-dashboard-pbi-excel/
 │ ├── page_2
 │
 └── README.md
-...
+```
 
 ---
 
