@@ -1,5 +1,13 @@
 # 🚀 Amazon E-Commerce Sales Analytics Dashboard (Power BI)
 
+<p align="center">
+  <img src="images/page_1.png" width="800">
+</p>
+
+<p align="center">
+  <img src="images/page_2.png" width="800">
+</p>
+
 A complete end-to-end **Amazon E-commerce Sales Analysis Dashboard** built using **Power BI, Excel, and DAX**, covering sales performance, orders, courier tracking, category insights, and state-level business trends.
 
 ---
